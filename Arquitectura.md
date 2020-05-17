@@ -1,4 +1,3 @@
-## Arquitectura
 **Kintun** está desarrollada en 2 módulos:
 
 - Backend: A través de una API maneja la lógica de las necesidades de mapeo y provee la información necesaria a la plataforma. Construida con el framework ***NodeJs*** y con ***Typescript*** como lenguaje.
