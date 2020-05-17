@@ -6,6 +6,6 @@ El proyecto surgió a partir de la idea de centralizar productos de mapeo que Wi
 
 ## Documentación
 ### Arquitectura del proyecto
-[Ver arquitectura del proyecto]()
+[Ver arquitectura del proyecto](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/wiki/Arquitectura)
 ### Preparación del entorno
-[Ver preparación del entorno]()
+[Ver preparación del entorno](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/wiki/Instalaci%C3%B3n-del-ambiente)
