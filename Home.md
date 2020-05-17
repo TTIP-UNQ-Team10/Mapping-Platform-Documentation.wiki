@@ -5,4 +5,7 @@
 El proyecto surgió a partir de la idea de centralizar productos de mapeo que Wingu contiene, creando un producto estándar para que cualquier organización que tenga una necesidad de mapeo en particular (por ej. realizar un relevamiento de asentamientos informales) la pueda satisfacer con la plataforma, pudiendo personalizar su información a gusto.
 
 ## Documentación
-
+### Arquitectura del proyecto
+[Ver arquitectura del proyecto]()
+### Preparación del entorno
+[Ver preparación del entorno]()
