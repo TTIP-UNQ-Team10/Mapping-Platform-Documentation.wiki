@@ -10,4 +10,4 @@
       - **Categorías**  
         - Ver lista de Categorías  
         - Crear una nueva Categoría
-      - **Salir**
+    - **Salir**
