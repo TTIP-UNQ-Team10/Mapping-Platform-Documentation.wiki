@@ -6,7 +6,9 @@
   - ***Docker*** como contenedor de la base de datos.
   - ***Mocha*** para el desarrollo de tests unitarios.
  
-- **Frontend:** Tenemos un cliente desarrollado en ***ReactJs*** que consume la API para generar los mapeos, y contiene los estilos personalizables para cada cliente. Se utilizan las siguientes tecnologías:
+- **Frontend:** Tenemos un cliente desarrollado en ***ReactJs*** con ***React-Hooks*** y ***Javascript*** como lenguaje que consume la API para generar los mapeos, y contiene los estilos personalizables para cada cliente. Se utilizan las siguientes tecnologías:
   - ***Leaflet*** para el renderizado de los mapas.
   - ***CSS*** para el estilo de las pantallas.
+  - ***Bootstrap*** para comprementar los estilos.
   - ***Jest*** para el desarrollo de tests unitarios.
+  
