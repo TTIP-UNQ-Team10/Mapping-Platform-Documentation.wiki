@@ -1,8 +1,8 @@
 # Kintun  
 
-- **Hospitales**
+- **Hospitales** *(público)*
   - Ver los hospitales de la Ciudad de Buenos Aires
-- **Login**
+- **Login** *(autenticación requerida)*
   - Identificarse como Usuario Administrador:  
     - **Home**  
       - **Hospitales**
