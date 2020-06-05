@@ -7,5 +7,5 @@ El usuario administrador puede iniciar sesión en la aplicación ingresando su e
 ### Pantalla Home
 Cuando el usuario administrador se loguea satisfactoriamente, en la pantalla principal puede ver una opción para ir al mapa a ver los mapeos de necesidades.
 
-### Ver mapa
+### Mapa de necesidades
 Cuando el usuario administrador entra en el mapa, puede ver todos los mapeos realizados y la información de cada uno.
