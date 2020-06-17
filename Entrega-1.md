@@ -5,18 +5,19 @@
 - Amarillo: Caso de uso modificado.
 - Blanco: Caso de uso existente.
 
-## Casos de uso
-### Mapa de necesidades
+# Casos de uso
 
-#### Objetivo
+## Mapa de necesidades
+
+### Objetivo
 Visualizar las necesidades cargadas en el mapa.
 
-#### Pre-condición
+### Pre-condición
 El administrador debe estar autenticado en el sistema.
 
-#### Escenario
+### Escenario
 - El usuario administrador se loguea en el sistema.
 - El usuario administrador visualiza las necesidades cargadas en el mapa.
 
-#### Post-condición
+### Post-condición
 Las necesidades cargadas se visualizan en el mapa.
