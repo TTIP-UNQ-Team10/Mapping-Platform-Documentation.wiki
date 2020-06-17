@@ -1,11 +1,39 @@
 ![Diagrama Caso De Uso](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/blob/master/assets/CasoDeUsoEntrega2.png)
 
-## Casos de uso
-### Inicio de sesión
-Si el usuario administrador se intenta autenticar con e-mail o contraseña erróneas, se le indicará el error.
+##### Referencias:
+- Verde: Nuevo caso de uso.
+- Amarillo: Caso de uso modificado.
+- Blanco: Caso de uso existente.
 
-### Pantalla Home
-Cuando el usuario administrador se loguea satisfactoriamente, en la pantalla principal puede ver dos opciones: Una para ir al mapa a ver las necesidades cargadas, y la otra para ingresar al listado de categorías.
+# Casos de uso
 
-### Pantalla categorías
-Cuando el usuario administrador entra en el listado de categorías, puede ver todas las categorías creadas y tiene la posibilidad de crearlas.
+## Mapa de necesidades
+
+### Objetivo
+Visualizar las necesidades cargadas en el mapa.
+
+### Pre-condición
+El usuario administrador debe estar autenticado en el sistema.
+
+### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador visualiza las necesidades cargadas en el mapa.
+
+### Post-condición
+Las necesidades cargadas se visualizan en el mapa.
+
+## Actualización de Categorías
+
+### Objetivo
+Crear, modificar, eliminar y visualizar las categorias de las necesidades de mapeo.
+
+### Pre-condición
+El usuario administrador debe estar autenticado en el sistema.
+
+### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador completa los datos necesarios para crear una categoría.
+- El sistema crea una categoría.
+
+### Post-condición
+Se visualiza el estado de las categorías en el listado.
