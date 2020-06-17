@@ -1,22 +1,73 @@
 ![Diagrama Caso De Uso](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/blob/master/assets/CasoDeUsoEntrega3.png)
 
-## Casos de uso
+##### Referencias:
+- Verde: Nuevo caso de uso.
+- Amarillo: Caso de uso modificado.
+- Blanco: Caso de uso existente.
 
-### Tipos de usuario
-Existen 2 tipos de usuario: _Administrador_ y _Usuario público_
+##### Roles
+Existen 2 tipos de roles en el sistema: El **_Usuario Administrador_** y el **_Usuario Público_**.
 
-### Pantalla Home
-Cuando el usuario administrador se loguea satisfactoriamente, en la pantalla principal se puede:
-- Ir al mapa de necesidades
-- Ir al listado de categorías
-- Ir al listado de tipos de necesidades
-- Crear una necesidad
+# Casos de uso
 
-### Pantalla tipos de necesidades
-Cuando el usuario administrador entra en el listado de tipos de necesidades, puede ver todos los tipos de necesidades disponibles y tiene la posibilidad de crear uno y asociarle categorías.
+## Mapa de necesidades
 
-### Pantalla necesidades
-El usuario administrador puede crear una necesidad asignándole una categoría y un tipo, además del nombre. Luego esta necesidad creada se verá reflejada en el mapa de necesidades.
+### Objetivo
+Visualizar las necesidades cargadas en el mapa.
 
-### Mapa de necesidades
-Tanto el usuario administrador como el usuario público pueden ver las necesidades mapeadas, realizar búsquedas y filtrar por categoría, o también por tipo de necesidad.
+### Escenario
+- El usuario público visualiza las necesidades cargadas en el mapa.
+- El usuario público filtra lo que se visualiza en el mapa por alguna categoría.
+
+### Post-condición
+- Las necesidades cargadas se visualizan en el mapa.
+- El sistema filtra el mapa de necesidades por esa categoría, si ésta es válida.
+
+## Actualización de Categorías
+
+### Objetivo
+Crear, modificar, eliminar y visualizar las categorias de las necesidades de mapeo.
+
+### Pre-condición
+El usuario administrador debe estar autenticado en el sistema.
+
+### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador completa los datos necesarios para crear una categoría.
+- El sistema crea una categoría.
+
+### Post-condición
+Se visualiza el estado de las categorías en el listado.
+
+## Actualización de Tipos de Necesidad
+
+### Objetivo
+Crear, modificar, eliminar y visualizar los tipos de necesidad disponibles.
+
+### Pre-condición
+El usuario administrador debe estar autenticado en el sistema.
+
+### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador completa los datos necesarios para crear un tipo de necesidad.
+- El sistema crea un tipo de necesidad.
+
+### Post-condición
+Se visualiza el estado de los tipos de necesidad en el listado.
+
+## Actualización de Necesidades
+
+### Objetivo
+Crear, eliminar y visualizar los mapeos de necesidades.
+
+### Pre-condición
+El usuario administrador debe estar autenticado en el sistema.
+
+### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador completa los datos necesarios para crear una necesidad a mapear.
+- El usuario administrador interactúa con el mapa para generar el mapeo de la necesidad.
+- El sistema crea y mapea la necesidad.
+
+### Post-condición
+Se visualiza en el mapa público las necesidades creadas y existentes.
