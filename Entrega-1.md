@@ -1,11 +1,22 @@
 ![Diagrama Caso De Uso](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/blob/master/assets/CasoDeUsoEntrega1.png)
 
+##### Referencias:
+- Verde: Nuevo caso de uso.
+- Amarillo: Caso de uso modificado.
+- Blanco: Caso de uso existente.
+
 ## Casos de uso
-### Inicio de sesión
-El usuario administrador puede iniciar sesión en la aplicación ingresando su e-mail y contraseña.
-
-### Pantalla Home
-Cuando el usuario administrador se loguea satisfactoriamente, en la pantalla principal puede ver una opción para ir al mapa a ver los mapeos de necesidades.
-
 ### Mapa de necesidades
-Cuando el usuario administrador entra en el mapa, puede ver todos los mapeos realizados y la información de cada uno.
+
+#### Objetivo
+Visualizar las necesidades cargadas en el mapa.
+
+#### Pre-condición
+El administrador debe estar autenticado en el sistema.
+
+#### Escenario
+- El usuario administrador se loguea en el sistema.
+- El usuario administrador visualiza las necesidades cargadas en el mapa.
+
+#### Post-condición
+Las necesidades cargadas se visualizan en el mapa.
