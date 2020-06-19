@@ -1,0 +1,1 @@
+![Diagrama de Entidad-Relación](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/blob/master/assets/DiagramaEntidades.png)
