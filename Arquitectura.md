@@ -12,3 +12,5 @@
   - ***Bootstrap*** para comprementar los estilos.
   - ***Jest*** para el desarrollo de tests unitarios.
   
+## Diagrama de arquitectura
+![Diagrama de Arquitectura](https://github.com/TTIP-UNQ-Team10/Mapping-Platform-Documentation/blob/master/assets/DiagramaArquitectura.png)
