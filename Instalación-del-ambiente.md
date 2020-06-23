@@ -7,6 +7,7 @@ Primero, te tenés que clonar el [repositorio de la API](https://github.com/TTIP
 - [Docker](https://docs.docker.com/engine/installation/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 - [Typescript](https://www.typescriptlang.org/index.html#download-links)
+- [MySQL](https://dev.mysql.com/doc/workbench/en/wb-installing-linux.html)
 
 ### Pasos
 - Una vez clonado el repositorio, abrir una terminal y posicionarse sobre la carpeta root del proyecto.
