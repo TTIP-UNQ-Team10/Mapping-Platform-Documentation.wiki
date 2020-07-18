@@ -1,13 +1,17 @@
 # Kintun  
-
+- **Home Pública**  
+  - Ver Objetivo  
+  - Ir al mapa de las necesidades  
 - **Necesidades** *(público)*
   - Ver las necesidades mapeadas  
   - Filtrar las necesidades a ver  
+  - Crear un nuevo mapeo de una necesidad  
 - **Login** *(autenticación requerida)*
   - Identificarse como Usuario Administrador:  
-    - **Home**  
+    - **Dashboard**  
       - **Necesidades**
         - Ver las necesidades mapeadas  
+        - Filtrar las necesidades a ver  
         - Crear un nuevo mapeo  
       - **Categorías**  
         - Ver lista de Categorías  
@@ -15,5 +19,7 @@
         - Editar una Categoría  
       - **Tipo de Necesidad**  
         - Ver lista de los tipos de necesidades  
-        - Agregar un nuevo tipo de necesidad
+        - Agregar un nuevo tipo de necesidad  
+      - **Personalización**  
+        - Cambiar los estilos de colores de la aplicación
     - **Salir**
